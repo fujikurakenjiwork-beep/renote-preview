@@ -1,7 +1,7 @@
-:HL["/renote-preview/_next/static/chunks/28rg-miwgfl9l.css","style"]
-:HL["/renote-preview/_next/static/media/zen_old_mincho_japanese.p.453c_fkpb3x7i.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/renote-preview/_next/static/chunks/2s8on-rrzsxr6.css","style"]
+:HL["/renote-preview/_next/static/media/zen_old_mincho_japanese.p.3z4fmjqcvc9dj.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/renote-preview/_next/static/media/zen_old_mincho_latin.p.0i4d82yk51p7_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"caring-for-body-and-mind","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"journal","h":262208,"c":"$Q2"}]]
-0:{"b":"JfXdZrOKO0Y_ehXQujxHD","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"GikiCCHi3dOI-rHYYrsiC","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
