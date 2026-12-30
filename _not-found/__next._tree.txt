@@ -1,4 +1,4 @@
-:HL["/renote-preview/_next/static/chunks/0uwajaxld9tnq.css","style"]
+:HL["/renote-preview/_next/static/chunks/28rg-miwgfl9l.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"OCtDaBs-8mTpAXXtSoMIY","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"JfXdZrOKO0Y_ehXQujxHD","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
